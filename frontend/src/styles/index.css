@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Global reset ──────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Exo 2', sans-serif;
+  background: #060b10;
+  color: #c8d0e0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Custom scrollbar ───────────────────────────────────────────────────────── */
+::-webkit-scrollbar       { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #080d12; }
+::-webkit-scrollbar-thumb { background: #1e2a3a; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #2e3e54; }
+
+/* ─── Faction glow utilities ─────────────────────────────────────────────────── */
+.usec-glow {
+  box-shadow: 0 0 20px rgba(79,209,255,0.4), 0 0 60px rgba(79,209,255,0.1);
+}
+.bear-glow {
+  box-shadow: 0 0 20px rgba(255,79,79,0.4), 0 0 60px rgba(255,79,79,0.1);
+}
+.scav-glow {
+  box-shadow: 0 0 20px rgba(255,204,0,0.4), 0 0 60px rgba(255,204,0,0.1);
+}
+
+/* ─── Text glow utilities ─────────────────────────────────────────────────────── */
+.text-glow-usec  { text-shadow: 0 0 14px rgba(79,209,255,0.9); }
+.text-glow-bear  { text-shadow: 0 0 14px rgba(255,79,79,0.9); }
+.text-glow-scav  { text-shadow: 0 0 14px rgba(255,204,0,0.9); }
+.text-glow-green { text-shadow: 0 0 10px rgba(0,255,136,0.8); }
+
+/* ─── Scanline overlay (use on overlay page) ─────────────────────────────────── */
+.scanlines {
+  position: relative;
+}
+.scanlines::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.04) 2px,
+    rgba(0,0,0,0.04) 4px
+  );
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* ─── Panel base ─────────────────────────────────────────────────────────────── */
+.panel {
+  background: #0d1117;
+  border: 1px solid #1e2a3a;
+}
+
+/* ─── Input focus ring ───────────────────────────────────────────────────────── */
+input:focus {
+  outline: none;
+  box-shadow: 0 0 0 1px rgba(79, 209, 255, 0.5);
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 220" fill="none">
+  <!-- USEC Operator — cyan tactical silhouette -->
+
+  <!-- Helmet -->
+  <ellipse cx="60" cy="22" rx="17" ry="19" fill="#2a6e85"/>
+  <ellipse cx="60" cy="18" rx="18" ry="9" fill="#1a4e65" opacity="0.8"/>
+  <!-- Night vision mount -->
+  <rect x="54" y="8" width="12" height="7" rx="2" fill="#0e3a50"/>
+  <rect x="57" y="5" width="6" height="5" rx="1" fill="#0a2a38"/>
+  <!-- Visor line -->
+  <path d="M44 24 Q60 28 76 24" stroke="#4fd1ff" stroke-width="1" opacity="0.5" fill="none"/>
+
+  <!-- Neck -->
+  <rect x="55" y="40" width="10" height="8" rx="2" fill="#1e5c72"/>
+
+  <!-- Tactical vest / torso -->
+  <rect x="32" y="48" width="56" height="68" rx="7" fill="#1a4a5a"/>
+  <!-- Vest plate carrier lines -->
+  <rect x="38" y="55" width="16" height="13" rx="2" fill="#4fd1ff" opacity="0.18"/>
+  <rect x="66" y="55" width="16" height="13" rx="2" fill="#4fd1ff" opacity="0.18"/>
+  <rect x="38" y="74" width="16" height="11" rx="2" fill="#4fd1ff" opacity="0.12"/>
+  <rect x="66" y="74" width="16" height="11" rx="2" fill="#4fd1ff" opacity="0.12"/>
+  <!-- MOLLE center strip -->
+  <line x1="60" y1="50" x2="60" y2="116" stroke="#4fd1ff" stroke-width="0.8" opacity="0.2"/>
+  <!-- Shoulder armor -->
+  <ellipse cx="32" cy="58" rx="10" ry="7" fill="#1e5c72" opacity="0.9"/>
+  <ellipse cx="88" cy="58" rx="10" ry="7" fill="#1e5c72" opacity="0.9"/>
+
+  <!-- Left arm -->
+  <rect x="14" y="52" width="18" height="58" rx="8" fill="#1a4a5a"/>
+  <!-- Left hand -->
+  <ellipse cx="23" cy="112" rx="7" ry="5" fill="#1e5c72"/>
+
+  <!-- Right arm -->
+  <rect x="88" y="52" width="18" height="58" rx="8" fill="#1a4a5a"/>
+  <!-- Right hand / grip -->
+  <ellipse cx="97" cy="112" rx="7" ry="5" fill="#1e5c72"/>
+
+  <!-- Weapon (assault rifle, right side) -->
+  <rect x="97" y="86" width="7" height="42" rx="3" fill="#0e2a38"/>
+  <rect x="93" y="94" width="18" height="5" rx="2" fill="#0a1e2a"/>
+  <rect x="100" y="80" width="4" height="8" rx="1" fill="#0e2a38"/>
+
+  <!-- Legs -->
+  <rect x="33" y="116" width="24" height="74" rx="7" fill="#1a3a4a"/>
+  <rect x="63" y="116" width="24" height="74" rx="7" fill="#1a3a4a"/>
+  <!-- Knee pads -->
+  <rect x="35" y="140" width="20" height="12" rx="3" fill="#4fd1ff" opacity="0.15"/>
+  <rect x="65" y="140" width="20" height="12" rx="3" fill="#4fd1ff" opacity="0.15"/>
+  <!-- Boots -->
+  <rect x="31" y="180" width="26" height="10" rx="4" fill="#0e2030"/>
+  <rect x="61" y="180" width="26" height="10" rx="4" fill="#0e2030"/>
+
+  <!-- USEC patch (left arm) -->
+  <rect x="16" y="70" width="14" height="10" rx="2" fill="#4fd1ff" opacity="0.25"/>
+  <text x="23" y="78" text-anchor="middle" font-size="4" fill="#4fd1ff" opacity="0.8" font-family="monospace">USEC</text>
+
+  <!-- Helmet glow rim -->
+  <ellipse cx="60" cy="22" rx="17" ry="19" fill="none" stroke="#4fd1ff" stroke-width="0.5" opacity="0.35"/>
+</svg>

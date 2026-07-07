@@ -1,0 +1,84 @@
+/* ─── Radar sweep ──────────────────────────────────────────────────────────── */
+@keyframes radar-sweep {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.animate-radar-sweep {
+  animation: radar-sweep 4s linear infinite;
+  transform-origin: 0% 50%;
+}
+
+/* ─── Pulse glow ───────────────────────────────────────────────────────────── */
+@keyframes pulse-glow {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.25; }
+}
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* ─── Slide in from top ────────────────────────────────────────────────────── */
+@keyframes slide-in-top {
+  from { transform: translateY(-50px); opacity: 0; }
+  to   { transform: translateY(0);     opacity: 1; }
+}
+.animate-slide-in-top {
+  animation: slide-in-top 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* ─── Fade out ─────────────────────────────────────────────────────────────── */
+@keyframes fade-out {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+.animate-fade-out {
+  animation: fade-out 0.6s ease-in forwards;
+}
+
+/* ─── Scale pop in ─────────────────────────────────────────────────────────── */
+@keyframes pop-in {
+  0%   { transform: scale(0.6); opacity: 0; }
+  70%  { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(1); }
+}
+.animate-pop-in {
+  animation: pop-in 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* ─── Glitch text ──────────────────────────────────────────────────────────── */
+@keyframes glitch {
+  0%, 100% { text-shadow:  2px 0 #ff4f4f, -2px 0 #4fd1ff; }
+  25%       { text-shadow: -2px 0 #ff4f4f,  2px 0 #4fd1ff; }
+  50%       { text-shadow:  2px 2px #ff4f4f, -2px -2px #4fd1ff; }
+  75%       { text-shadow: -2px 2px #ff4f4f,  2px -2px #4fd1ff; }
+}
+.animate-glitch {
+  animation: glitch 0.25s ease-in-out infinite;
+}
+
+/* ─── Particle float up ────────────────────────────────────────────────────── */
+@keyframes float-up {
+  0%   { transform: translateY(0)   scale(1);   opacity: 0.8; }
+  100% { transform: translateY(-50px) scale(0); opacity: 0; }
+}
+.animate-float-up {
+  animation: float-up 1.2s ease-out forwards;
+}
+
+/* ─── Status dot blink ─────────────────────────────────────────────────────── */
+@keyframes status-blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}
+.animate-status-blink {
+  animation: status-blink 1.5s ease-in-out infinite;
+}
+
+/* ─── Event feed slide in ──────────────────────────────────────────────────── */
+@keyframes feed-item-in {
+  from { transform: translateX(20px); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+.animate-feed-item-in {
+  animation: feed-item-in 0.2s ease-out forwards;
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 220" fill="none">
+  <!-- SCAV — ragged civilian/bandit silhouette, yellow/brown theme -->
+
+  <!-- Head / worn hat -->
+  <ellipse cx="60" cy="24" rx="16" ry="17" fill="#5a4a18"/>
+  <!-- Rough cap brim -->
+  <rect x="40" y="30" width="40" height="5" rx="2" fill="#3a3010"/>
+  <!-- Face roughness -->
+  <ellipse cx="60" cy="36" rx="12" ry="8" fill="#4a3a14"/>
+
+  <!-- Neck -->
+  <rect x="56" y="43" width="8" height="7" rx="2" fill="#4a3a14"/>
+
+  <!-- Ragged jacket / torso -->
+  <path d="M30 50 L90 50 L92 118 L28 118 Z" fill="#4a3818" rx="4"/>
+  <!-- Jacket lapels -->
+  <path d="M60 50 L50 68 L60 64 L70 68 Z" fill="#3a2a10" opacity="0.6"/>
+  <!-- Random rag pouches -->
+  <rect x="33" y="65" width="14" height="10" rx="2" fill="#ffcc00" opacity="0.15"/>
+  <rect x="73" y="65" width="14" height="10" rx="2" fill="#ffcc00" opacity="0.12"/>
+  <rect x="35" y="82" width="10" height="8" rx="2" fill="#ffcc00" opacity="0.1"/>
+  <!-- Rope/belt around waist -->
+  <rect x="30" y="108" width="60" height="4" rx="2" fill="#3a2808" opacity="0.7"/>
+
+  <!-- Left arm (slightly bent) -->
+  <path d="M14 54 Q10 90 18 112" stroke="#4a3818" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <!-- Right arm (holding weapon) -->
+  <path d="M106 54 Q110 88 102 110" stroke="#4a3818" stroke-width="16" stroke-linecap="round" fill="none"/>
+
+  <!-- Improvised weapon (pipe / shotgun) -->
+  <rect x="102" y="78" width="6" height="46" rx="3" fill="#2a1a08"/>
+  <rect x="98" y="86" width="14" height="5" rx="2" fill="#1e1208"/>
+
+  <!-- Legs (baggy) -->
+  <rect x="31" y="118" width="26" height="74" rx="6" fill="#3a2808"/>
+  <rect x="63" y="118" width="26" height="74" rx="6" fill="#3a2808"/>
+  <!-- Worn boots -->
+  <rect x="28" y="182" width="29" height="9" rx="3" fill="#2a1a08"/>
+  <rect x="62" y="182" width="29" height="9" rx="3" fill="#2a1a08"/>
+
+  <!-- Scav badge / patch (rough) -->
+  <rect x="34" y="74" width="12" height="8" rx="1" fill="#ffcc00" opacity="0.18"/>
+  <text x="40" y="81" text-anchor="middle" font-size="3.5" fill="#ffcc00" opacity="0.7" font-family="monospace">SCAV</text>
+
+  <!-- Glow hint -->
+  <ellipse cx="60" cy="24" rx="16" ry="17" fill="none" stroke="#ffcc00" stroke-width="0.5" opacity="0.25"/>
+</svg>
